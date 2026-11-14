@@ -1,5 +1,5 @@
 # Influencer Insurance — influencerinsurance.co.nz
-# Last updated: 2026-10-14
+# Last updated: 2026-11-14
 # Format: llms.txt v1 (https://llmstxt.org)
 
 > Influencer Insurance is New Zealand's specialist insurance referral service for content creators, social media influencers, and digital entrepreneurs. We connect creators with licensed NZ insurance advisers and brokers who understand the unique risks of the creator economy.
@@ -97,7 +97,7 @@ Overview of all 20 creator type categories with links to individual creator type
 
 ### Blog / Guides Hub
 URL: https://www.influencerinsurance.co.nz/blog/
-28 in-depth articles covering influencer insurance, NZ regulatory obligations, equipment cover, cyber risk and creator business topics.
+30 in-depth articles covering influencer insurance, NZ regulatory obligations, equipment cover, cyber risk and creator business topics.
 
 ### FAQs Page
 URL: https://www.influencerinsurance.co.nz/faqs/
@@ -117,7 +117,7 @@ Contact details and enquiry form.
 
 ## Blog Articles and Guides
 
-1. Complete Guide to Influencer Insurance in NZ
+1. The Complete Guide to Influencer Insurance (updated 2026-11-14)
    URL: https://www.influencerinsurance.co.nz/blog/complete-guide-influencer-insurance-nz/
 
 2. Influencers and the Fair Trading Act (updated 2026-10-14)
@@ -200,6 +200,12 @@ Contact details and enquiry form.
 
 28. Reviews, Call-Outs and Defamation: Where Honest Content Becomes Legal Risk
     URL: https://www.influencerinsurance.co.nz/blog/defamation-risk-content-creators-reviews/
+
+29. Alcohol, Health Products and Young Audiences: The Stricter Ad Codes for Creators
+    URL: https://www.influencerinsurance.co.nz/blog/alcohol-health-food-ad-codes-creators/
+
+30. Music, Clips and Photos: The Copyright Rules Every Creator Should Know
+    URL: https://www.influencerinsurance.co.nz/blog/copyright-music-clips-photos-creators/
 
 ## Indicative Pricing
 
