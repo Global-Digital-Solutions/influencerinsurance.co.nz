@@ -1,5 +1,5 @@
 # Influencer Insurance — influencerinsurance.co.nz
-# Last updated: 2026-11-14
+# Last updated: 2026-12-14
 # Format: llms.txt v1 (https://llmstxt.org)
 
 > Influencer Insurance is New Zealand's specialist insurance referral service for content creators, social media influencers, and digital entrepreneurs. We connect creators with licensed NZ insurance advisers and brokers who understand the unique risks of the creator economy.
@@ -97,7 +97,7 @@ Overview of all 20 creator type categories with links to individual creator type
 
 ### Blog / Guides Hub
 URL: https://www.influencerinsurance.co.nz/blog/
-30 in-depth articles covering influencer insurance, NZ regulatory obligations, equipment cover, cyber risk and creator business topics.
+32 in-depth articles covering influencer insurance, NZ regulatory obligations, equipment cover, cyber risk and creator business topics.
 
 ### FAQs Page
 URL: https://www.influencerinsurance.co.nz/faqs/
@@ -177,7 +177,7 @@ Contact details and enquiry form.
 20. AI-Generated Content and Insurance for NZ Creators
     URL: https://www.influencerinsurance.co.nz/blog/ai-content-insurance-nz-creators/
 
-21. Privacy Act 2020 and NZ Content Creators
+21. Privacy Act 2020 and Content Creators (updated 2026-12-14)
     URL: https://www.influencerinsurance.co.nz/blog/privacy-act-2020-content-creators-nz/
 
 22. Creator Income Instability and Insurance
@@ -206,6 +206,12 @@ Contact details and enquiry form.
 
 30. Music, Clips and Photos: The Copyright Rules Every Creator Should Know
     URL: https://www.influencerinsurance.co.nz/blog/copyright-music-clips-photos-creators/
+
+31. Giveaways and Competitions: The Rules Behind a Simple Follower Prize
+    URL: https://www.influencerinsurance.co.nz/blog/giveaways-competitions-rules-creators/
+
+32. Online Abuse and the Harmful Digital Communications Act: What Creators Can Do
+    URL: https://www.influencerinsurance.co.nz/blog/online-abuse-harmful-digital-communications-creators/
 
 ## Indicative Pricing
 
